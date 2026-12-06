@@ -1,0 +1,64 @@
+"Phrases"
+{
+	"Warmup Prefix"
+	{
+		"en"		"[Warmup]"
+		"es"		"[Calentamiento]"
+		"pt"		"[Aquecimento]"
+		"ru"		"[Разминка]"
+		"de"		"[Aufwärmen]"
+		"fr"		"[Échauffement]"
+		"chi"		"[热身]"
+		"zho"		"[熱身]"
+	}
+
+	"Warmup Countdown"
+	{
+		"#format"	"{1:d}"
+		"en"		"The match starts in {1} seconds."
+		"es"		"La partida empieza en {1} segundos."
+		"pt"		"A partida começa em {1} segundos."
+		"ru"		"Матч начнётся через {1} сек."
+		"de"		"Das Match beginnt in {1} Sekunden."
+		"fr"		"Le match commence dans {1} secondes."
+		"chi"		"比赛将在 {1} 秒后开始。"
+		"zho"		"比賽將在 {1} 秒後開始。"
+	}
+
+	"Warmup Countdown Singular"
+	{
+		"#format"	"{1:d}"
+		"en"		"The match starts in {1} second."
+		"es"		"La partida empieza en {1} segundo."
+		"pt"		"A partida começa em {1} segundo."
+		"ru"		"Матч начнётся через {1} сек."
+		"de"		"Das Match beginnt in {1} Sekunde."
+		"fr"		"Le match commence dans {1} seconde."
+		"chi"		"比赛将在 {1} 秒后开始。"
+		"zho"		"比賽將在 {1} 秒後開始。"
+	}
+
+	"Warmup Finished"
+	{
+		"en"		"Warmup finished. Restarting match..."
+		"es"		"Calentamiento terminado. Reiniciando partida..."
+		"pt"		"Aquecimento terminado. Reiniciando a partida..."
+		"ru"		"Разминка окончена. Перезапуск матча..."
+		"de"		"Aufwärmphase beendet. Match wird neu gestartet..."
+		"fr"		"Échauffement terminé. Redémarrage du match..."
+		"chi"		"热身结束，正在重新开始比赛..."
+		"zho"		"熱身結束，正在重新開始比賽..."
+	}
+
+	"Warmup Disabled"
+	{
+		"en"		"Warmup disabled."
+		"es"		"Calentamiento desactivado."
+		"pt"		"Aquecimento desativado."
+		"ru"		"Разминка отключена."
+		"de"		"Aufwärmphase deaktiviert."
+		"fr"		"Échauffement désactivé."
+		"chi"		"热身已关闭。"
+		"zho"		"熱身已關閉。"
+	}
+}
